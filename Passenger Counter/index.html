@@ -1,28 +1,40 @@
+<!DOCTYPE html>
 <html>
-    <head>
-        <link rel="stylesheet" href="index.css">
-    </head>
-            <button id="clear-btn" onclick="clearAll()">CLEAR</button>
-            <body>
-                <div class="main-body">
-                    <h1 id="passenger">CURRENT PASSENGERS:</h1>
-                    <h2 id="count">0</h2>
-                    <div>
-                        <button id="increment" onclick="increment()">INCREMENT</button>
-                        <button id="decrement" onclick="decrement()">DECREMENT</button><br><br>
-                        <button id="increment-two" onclick="incrementPlusTwo()">+2</button>
-                        <button id="increment-three" onclick="incrementPlusThree()">+3</button>
-                        <button id="increment-four" onclick="incrementPlusFour()">+4</button>
-                        <button id="increment-five" onclick="incrementPlusFive()">+5</button>
-                        <button id="decrement-two" onclick="decrementMinusTwo()">-2</button>
-                        <button id="decrement-three" onclick="decrementMinusThree()">-3</button>
-                        <button id="decrement-four" onclick="decrementMinusFour()">-4</button>
-                        <button id="decrement-five" onclick="decrementMinusFive()">-5</button><br>
-                        <button id="save" onclick="save()">SAVE</button>
-                    </div>
-                        <h2 id="entries-fn">Previous Enteries: </h2>
+
+<head>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <button id="clear-btn" onclick="clearAll()">CLEAR</button>
+    <div class="main-body">
+        <h1 id="passenger">CURRENT PASSENGERS:</h1>
+        <h2 id="count">0</h2>
+        <div id="control-group">
+            <div class="controls increment">
+                <button class="main-control-button" onclick="increment()">INCREMENT</button>
+                <div class="secondary-controls-button">
+                    <button onclick="incrementPlusTwo()">+2</button>
+                    <button onclick="incrementPlusThree()">+3</button>
+                    <button onclick="incrementPlusFour()">+4</button>
+                    <button onclick="incrementPlusFive()">+5</button>
                 </div>
-            <script src="index.js"></script>
-        </body>
-        <h3 id="max-passengers">Maximum Passengers: 100</h3>
+            </div>
+            <div class="controls decrement">
+                <button class="main-control" onclick="decrement()">DECREMENT</button>
+                <div class="secondary-controls-button">
+                    <button onclick="decrementMinusTwo()">-2</button>
+                    <button onclick="decrementMinusThree()">-3</button>
+                    <button onclick="decrementMinusFour()">-4</button>
+                    <button onclick="decrementMinusFive()">-5</button>
+                </div>
+            </div>
+        </div>
+        <button id="save" onclick="save()">SAVE</button>
+        <h2 id="entries-fn">Previous Enteries: </h2>
+    </div>
+    <h3 id="max-passengers">Maximum Passengers: 100</h3>
+    <script src="index.js"></script>
+</body>
+
 </html>
