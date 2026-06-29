@@ -1,6 +1,6 @@
 body{
     background-image: url(subway.jpeg);
-    background-color: #333333;
+    background-color: #2d2d2d;
     background-blend-mode: multiply;
     background-size: cover;
     display: flex;
@@ -9,6 +9,7 @@ body{
     align-content: center;
     margin-top: auto;
     min-width: max-content;
+    max-width: 100%;
     min-height: fit-content; 
 }
 
